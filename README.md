@@ -46,9 +46,9 @@ start.bat
 ```
 
 Once running, access:
-- **Web User Interface**: [http://127.0.0.1:3000](http://127.0.0.1:3000)
-- **Interactive OpenAPI Docs**: [http://127.0.0.1:8080/docs](http://127.0.0.1:8080/docs)
-- **Backend Health Check**: [http://127.0.0.1:8080/api/health](http://127.0.0.1:8080/api/health)
+- **Web User Interface**:(https://data-forge-ai-4eqe.vercel.app)
+- **Interactive OpenAPI Docs**:(https://dataforge-ai-m4sr.onrender.com/docs)
+- **Backend Health Check**:(https://dataforge-ai-m4sr.onrender.com/api/health)
 
 ---
 
