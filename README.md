@@ -1,214 +1,293 @@
-# DataForge AI
 
-### Universal Business Data Intelligence & Anomaly Detection Platform
+# 📊 DataForge AI
 
-DataForge AI is an enterprise-grade data intelligence platform designed to ingest raw business datasets (CSV and multi-worksheet Excel workbooks), infer semantics and profiles, execute non-code reversible data cleaning, detect statistical and machine learning anomalies (Isolation Forest + IQR/Z-score), evaluate custom business rules and approved exceptions, generate predictive insights, and automatically synthesize interactive CRUD database applications with AI App Studio.
+### 🧠 Universal Business Data Intelligence & Anomaly Detection Platform
+
+📈 📂 🤖 📊 ✨
+
+**DataForge AI** is an enterprise-grade data intelligence platform that transforms raw business datasets into meaningful insights. It supports CSV files and multi-worksheet Excel workbooks, performs automated data profiling, reversible cleaning, anomaly detection, business rule evaluation, predictive analytics, and AI-powered application generation.
+
+*From raw business data to intelligent decisions.*
+
+![Deployment](https://img.shields.io/badge/STATUS-LIVE%20AND%20DEPLOYED-e63946?style=flat-square)
+![Frontend](https://img.shields.io/badge/FRONTEND-VERCEL-f08080?style=flat-square)
+![Backend](https://img.shields.io/badge/BACKEND-RENDER-e63946?style=flat-square)
+
+---
+
+## 🌐 Live Application
+
+🚀 DataForge AI is fully deployed and accessible online.
+
+| Service | Link |
+|---|---|
+| 💻 Web Application | [Launch DataForge AI](https://data-forge-ai-4eqe.vercel.app) |
+| ⚙️ Backend API Documentation | [Explore API Docs](https://dataforge-ai-m4sr.onrender.com/docs) |
+| 💚 Backend Health Check | [Check API Status](https://dataforge-ai-m4sr.onrender.com/api/health) |
 
 ---
 
 ## 🏗️ Architecture Overview
 
-```
-                      ┌──────────────────────────────────────────┐
-                      │    Modern Web Client (React 18 / Vite)   │
-                      │  Tailwind CSS • Recharts • Lucide Icons  │
-                      └────────────────────┬─────────────────────┘
-                                           │
-                         HTTP REST API (Reverse Proxy /api)
-                                           │
-                      ┌────────────────────▼─────────────────────┐
-                      │        FastAPI Application Server        │
-                      ├────────────────────┬─────────────────────┤
-                      │   Universal Engine  │    AI App Studio    │
-                      ├────────────────────┼─────────────────────┤
-                      │ • Semantic Profiler│ • Excel Analyzer    │
-                      │ • Cleaning Engine  │ • SQLite Blueprint  │
-                      │ • Isolation Forest │ • Dynamic Entities  │
-                      │ • Business Rules   │ • Starter Templates │
-                      │ • Visualizer / Pred│ • CRUD Runner       │
-                      └────────────────────┴─────────────────────┘
-```
+DataForge AI follows a frontend-backend architecture with two main components: the Universal Data Intelligence Engine and AI App Studio.
+
+- 💻 **Frontend:** React 18, Vite, Tailwind CSS and Recharts.
+- ⚙️ **Backend:** FastAPI application server.
+- 🧠 **Universal Engine:** Profiling, cleaning, anomaly detection, business rules and predictions.
+- 🤖 **AI App Studio:** Excel analysis, database generation and CRUD applications.
 
 ---
 
-## ⚡ Quick Start (One-Command Startup)
+## ✨ Key Features
 
-The repository includes cross-platform startup scripts that automatically verify prerequisites, provision the Python virtual environment and Node modules if missing, free lingering ports, and start both servers.
+### 📂 1. Universal Data Ingestion
+- Upload CSV and Excel files.
+- Process multi-worksheet workbooks.
+- Switch between worksheets.
+- Automatically identify data structures and column types.
 
-### macOS / Linux
+### 🔍 2. Data Profiling & Exploration
+- Automatic semantic column classification.
+- Data completeness scores.
+- Missing-value detection.
+- Interactive dataset exploration.
+
+### 🧹 3. Reversible Data Cleaning
+- Remove duplicate records.
+- Trim unnecessary whitespace.
+- Handle missing values.
+- Apply cleaning operations without writing code.
+- Review and reverse transformations.
+
+### 🚨 4. Machine Learning Anomaly Detection
+- Isolation Forest anomaly detection.
+- IQR statistical analysis.
+- Z-score detection.
+- Multi-metric anomaly identification.
+
+### 📋 5. Business Rules & Exception Management
+- Custom business thresholds.
+- Automated rule evaluation.
+- Severity-based exception classification.
+- Approved exception management.
+
+### 📈 6. Predictive Analytics & Visualizations
+- Trend-based predictions.
+- Automated analytical insights.
+- Histogram and bar chart recommendations.
+- Scatter plots and correlation analysis.
+
+### 🤖 7. AI App Studio
+- Analyze uploaded Excel workbooks.
+- Generate database blueprints.
+- Create dynamic relational entities.
+- SQLite-based record storage.
+- Predefined business templates.
+- Full CRUD functionality.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| 💻 Frontend | React 18, Vite, TypeScript |
+| 🎨 Styling | Tailwind CSS |
+| 📊 Visualization | Recharts, Lucide Icons |
+| ⚙️ Backend | Python, FastAPI |
+| 📂 Data Processing | Pandas, NumPy |
+| 🧠 Machine Learning | Scikit-learn, Isolation Forest |
+| 📐 Statistics | IQR, Z-score |
+| 🗄️ Database | SQLite |
+| 🔗 Communication | REST API |
+| ☁️ Frontend Hosting | Vercel |
+| ☁️ Backend Hosting | Render |
+| 🐳 Containerization | Docker, Docker Compose |
+
+---
+
+## 🚀 Quick Start
+
+The repository includes startup scripts that automatically check prerequisites, prepare dependencies and launch both development servers.
+
+### 🍎 macOS / Linux
+
 ```bash
 ./start.sh
 ```
 
-### Windows
-```cmd
+### 🪟 Windows
+
+```bash
 start.bat
 ```
 
-Once running, access:
-- **Web User Interface**:(https://data-forge-ai-4eqe.vercel.app)
-- **Interactive OpenAPI Docs**:(https://dataforge-ai-m4sr.onrender.com/docs)
-- **Backend Health Check**:(https://dataforge-ai-m4sr.onrender.com/api/health)
+Open the local application at `http://localhost:3000`.
 
 ---
 
-## 🛠️ Prerequisites & Tested Versions
+## 💻 Prerequisites
 
-| Software | Supported Versions | Notes |
-| :--- | :--- | :--- |
-| **Python** | 3.9, 3.10, 3.11, 3.12, 3.13 | Standard scientific stack (FastAPI, Pandas, Scikit-learn) |
-| **Node.js** | 18.x, 20.x, 22.x | LTS recommended |
-| **npm** | 9.x+ | Distributed with Node.js |
+| Software | Supported Versions |
+|---|---|
+| 🐍 Python | 3.9–3.13 |
+| 🟢 Node.js | 18.x, 20.x, 22.x |
+| 📦 npm | 9.x or later |
 
 ---
 
-## 💻 Manual Setup (Step-by-Step)
+## ⚙️ Manual Development Setup
 
-If you prefer to run services manually in separate terminal windows:
+### 1. 🔐 Environment Configuration
 
-### 1. Environment Configuration
-Copy the provided environment example:
 ```bash
 cp .env.example .env
 ```
 
-### 2. Backend Setup
+### 2. 🐍 Backend Setup
+
 ```bash
 cd backend
+
 python3 -m venv venv
-source venv/bin/activate       # On Windows: venv\Scripts\activate
+source venv/bin/activate
+
 pip install --upgrade pip
 pip install -r requirements.txt
-export PYTHONPATH="$(pwd)"    # On Windows: set PYTHONPATH=%CD%
+
+export PYTHONPATH="$(pwd)"
+
 uvicorn app.main:app --host 127.0.0.1 --port 8080 --reload
 ```
 
-### 3. Frontend Setup
+Windows activation:
+
+```bash
+venv\Scripts\activate
+```
+
+Backend documentation: `http://localhost:8080/docs`
+
+### 3. ⚛️ Frontend Setup
+
+Open another terminal:
+
 ```bash
 cd frontend
+
 npm install
 npm run dev -- --port 3000 --host 127.0.0.1
 ```
 
----
-
-## 🧪 Automated Testing & Verification
-
-The project includes an end-to-end Python test suite that tests all 9 core capabilities without relying on external network access:
-
-```bash
-PYTHONPATH=backend backend/venv/bin/python3 -m unittest backend/tests/test_api.py
-```
-
-### Verified Capabilities:
-1. **Universal Ingestion**: CSV and multi-worksheet Excel (.xlsx, .xls) parsing with sheet switching.
-2. **Data Profiling**: Automatic column type inference (dates, currency, categories, metrics), completeness scores, and null auditing.
-3. **Reversible Data Cleaning**: Non-code rule pipelines (whitespace trimming, duplicate removal, missing-value imputation).
-4. **Machine Learning Anomaly Engine**: Multi-metric Isolation Forest ensemble trees combined with robust IQR and Z-score statistical boundaries.
-5. **Business Rules & Exceptions**: Custom business threshold evaluations, severity tagging, and management exception tracking.
-6. **Smart Visualizations**: Deterministic chart recommendations (histograms, bar distributions, scatter correlations).
-7. **Predictive Analytics**: Deterministic trend regressions and evidence-based findings.
-8. **AI App Studio**: Dynamic relational schema generation, SQLite entity storage, starter business templates, and full record CRUD.
+Open `http://localhost:3000`.
 
 ---
 
-## ☁️ Cloud Deployment (Vercel + Render)
+## ☁️ Cloud Deployment
 
-DataForge AI is pre-configured for modern two-tier cloud deployment:
+DataForge AI is fully deployed using a two-tier cloud architecture.
 
-- **Frontend (Vercel)**:
-  - Framework: Vite / React SPA
-  - Built with `frontend/vercel.json` rewrites for client-side routing.
-  - Connects to backend via environment variable: `VITE_API_BASE_URL`.
+### ▲ Frontend — Vercel
 
-- **Backend (Render / Railway / Cloud Run)**:
-  - Runtime: Python 3.11 (`.python-version` & `runtime.txt`)
-  - Server: FastAPI / Uvicorn with auto-port binding via `render.yaml`.
-  - Machine learning engines (Scikit-Learn, Pandas, NumPy) with pre-compiled wheels.
+- React and Vite application.
+- Client-side routing and Vercel rewrites.
+- Backend connection through `VITE_API_BASE_URL`.
+- Optimized frontend builds.
+
+### ☁️ Backend — Render
+
+- Python 3.11 runtime.
+- FastAPI and Uvicorn.
+- Deployment configuration through `render.yaml`.
+- Machine learning and scientific computing dependencies.
+
+### 🔗 Live Deployment Links
+
+- [DataForge AI — Web Application](https://data-forge-ai-4eqe.vercel.app)
+- [Backend API](https://dataforge-ai-m4sr.onrender.com)
+- [Swagger Documentation](https://dataforge-ai-m4sr.onrender.com/docs)
 
 ---
 
 ## 🐳 Docker Deployment
 
-A multi-stage container specification is provided for single-command production deployment:
+The project also supports containerized deployment.
 
 ```bash
 docker compose up --build
 ```
-This builds the optimized React static frontend and serves the application through the FastAPI backend container at port `8080`.
+
+This builds the frontend and backend services using the configured production setup.
+
+---
+
+## 🧪 Automated Testing
+
+DataForge AI includes an automated Python test suite for verifying its core capabilities.
+
+Run the tests:
+
+```bash
+PYTHONPATH=backend backend/venv/bin/python3 -m unittest backend/tests/test_api.py
+```
+
+### Verified Capabilities
+
+1. 📂 Universal CSV and Excel ingestion.
+2. 🔍 Data profiling and column classification.
+3. 🧹 Reversible data cleaning.
+4. 🚨 Machine learning anomaly detection.
+5. 📋 Business rules and exception management.
+6. 📊 Automated visualizations.
+7. 📈 Predictive analytics.
+8. 🤖 AI App Studio and CRUD functionality.
 
 ---
 
 ## 📁 Repository Structure
 
-```
-DataForge AI/
+The repository is organized into separate backend, frontend, and sample-data directories.
+
+See the complete folder structure below.
+
+```text
+DataForge-AI/
 ├── backend/
-│   ├── app/
-│   │   ├── engine/             # Core data intelligence modules
-│   │   │   ├── anomaly.py      # Isolation Forest + IQR/Z-score ML detector
-│   │   │   ├── business_rules.py# Threshold checking & approved exceptions
-│   │   │   ├── cleaner.py      # Non-code reversible transformation engine
-│   │   │   ├── data_store.py   # In-memory dataframe session store
-│   │   │   ├── predictor.py    # Trend regressions & natural language insights
-│   │   │   ├── profiler.py     # Automatic semantic column classification
-│   │   │   ├── search_engine.py# Universal Excel & fuzzy search engine
-│   │   │   └── visualizer.py   # Dynamic chart recommendation engine
-│   │   ├── routers/
-│   │   │   └── studio_router.py# AI App Studio REST API endpoints
-│   │   ├── studio/
-│   │   │   ├── analyzer.py     # Excel workbook parser & blueprint builder
-│   │   │   ├── db.py           # SQLite persistence layer for generated apps
-│   │   │   └── templates.py    # Pre-built business application templates
-│   │   ├── __init__.py
-│   │   └── main.py             # FastAPI entrypoint & middleware configuration
-│   ├── data/                   # Persistent SQLite databases (.gitkeep)
-│   ├── tests/
-│   │   └── test_api.py         # End-to-end automated verification suite
-│   ├── requirements.txt        # Pinned Python dependencies
-│   └── .env.example
 ├── frontend/
-│   ├── public/
-│   │   └── logo.jpg            # Brand logo asset
-│   ├── src/
-│   │   ├── components/         # Modular React UI views
-│   │   │   ├── studio/         # AI App Generator studio components
-│   │   │   ├── AnomalyEngine.tsx
-│   │   │   ├── CleaningView.tsx
-│   │   │   ├── DataExplorer.tsx
-│   │   │   ├── ExecutiveDashboard.tsx
-│   │   │   ├── Predictions.tsx
-│   │   │   ├── RulesManager.tsx
-│   │   │   ├── Sidebar.tsx
-│   │   │   ├── UploadSection.tsx
-│   │   │   └── Visualizations.tsx
-│   │   ├── services/
-│   │   │   └── api.ts          # REST API client with env fallback
-│   │   ├── types/
-│   │   │   └── index.ts        # TypeScript schemas & interfaces
-│   │   ├── App.tsx             # Main dashboard layout
-│   │   ├── main.tsx            # Vite DOM entrypoint
-│   │   └── vite-env.d.ts       # Vite environment type declarations
-│   ├── package.json            # Pinned frontend dependencies
-│   ├── package-lock.json       # Exact dependency lockfile
-│   ├── tailwind.config.js      # Styling configuration
-│   ├── tsconfig.json           # TypeScript build rules
-│   └── vite.config.ts          # Vite build, proxy & code chunking setup
 ├── sample_data/
-│   ├── manufacturing_operations.csv # 500 manufacturing cycle & defect records
-│   └── supply_chain_multi_sheet.xlsx # Multi-sheet shipments & supplier workbook
-├── .env.example                # Unified environment variables template
-├── .gitignore                  # Git exclusions for OS, Python, Node, & DBs
-├── Dockerfile                  # Multi-stage production container
-├── docker-compose.yml          # Container service orchestrator
-├── start.sh                    # Self-healing startup script for macOS/Linux
-└── start.bat                   # Self-healing startup script for Windows
+├── .env.example
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+├── start.sh
+└── start.bat
 ```
 
 ---
 
 ## 🔒 Security & Privacy
 
-- No secrets, credentials, or machine-specific absolute file paths are committed.
-- Uploaded user files are processed in-memory or persisted locally into a managed SQLite database inside `backend/data/`.
-- Cross-Origin Resource Sharing (CORS) is configurable via the `CORS_ORIGINS` environment variable.
+- 🔐 No API secrets or passwords are committed.
+- 📂 Uploaded files are processed in memory or stored locally in the managed SQLite database.
+- 🌐 CORS settings are configurable through `CORS_ORIGINS`.
+- 🛡️ Environment-specific configuration is maintained separately from application code.
+
+---
+
+## 🌷 Project Vision
+
+DataForge AI was built around a simple idea: business data should be useful without requiring everyone to become a data analyst or programmer.
+
+From manufacturing and supply chain to procurement, inventory and operations, the goal is to make data analysis, anomaly detection and application generation accessible through one platform.
+
+---
+
+## 👩‍💻 About the Author
+
+**Shivangi Bamola**
+
+B.Tech | Artificial Intelligence & Data Science
+
+📊 🧠 🤖 ✨
+
+*Turning complex business data into clarity, one dataset at a time.*
